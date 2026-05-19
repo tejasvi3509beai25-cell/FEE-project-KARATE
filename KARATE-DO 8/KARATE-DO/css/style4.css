@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #fdfbf6;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #212221;
+}
+
+.navbar nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #ce1d1d;
+}
+
+.nav-btns a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: #e30808;
+}
+
+.nav-btns button {
+    padding: 10px 16px;
+    background: #ac0f17;
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 10px 50px 10px;
+    background: #fdfbf6;
+    font-size: m;
+}
+
+.hero-text {
+    width: 45%;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 50px;
+    margin-bottom: 25px;
+    color: #222121;
+}
+
+.hero-form {
+    display: flex;
+}
+
+.hero-form input {
+    padding: 12px;
+    width: 60%;
+    border: 1px solid #ccc;
+    border-radius: 6px 0 0 6px;
+}
+
+.hero-form button {
+    padding: 12px 20px;
+    border: none;
+    background: #008060;
+    color: white;
+    border-radius: 0 6px 6px 0;
+}
+
+.hero-cards {
+    display: flex;
+    gap: 50px;
+}
+
+.card {
+    width: 180px;
+    height: 220px;
+    background: white;
+    border-radius: 60px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.showcase {
+    background: #730313;
+    color: white;
+    padding: 70px 40px;
+}
+
+.showcase h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.showcase p {
+    max-width: 600px;
+    margin-bottom: 40px;
+    color: #cce3dd;
+    font-size: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+    padding-left: 100px;
+    padding-right: 50px;
+}
+
+.box {
+    background: #ffffff;
+    color: #333;
+    height: 160px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
